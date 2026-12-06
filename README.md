@@ -53,3 +53,4 @@ DB_DRIVER=mysql ./run_tests.sh          # optional: run against MySQL
 
 ## Rules
 Individual assignment. Do not modify `tests/`, `.github/`, or `src/db.php`. Official grading uses the instructor's pristine test copy.
+
